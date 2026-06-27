@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Update Docs After Code Changes",
+  "description": "Track code changes and update documentation after ~100 lines changed",
+  "version": "1",
+  "when": {
+    "type": "postTaskExecution"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "python update_docs.py"
+  }
+}

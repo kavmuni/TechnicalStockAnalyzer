@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Run Code Review on Python File Edit",
+  "description": "Run automatic code review only when Python files are edited",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "*.py"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "python code_review.py"
+  }
+}

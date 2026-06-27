@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Count Code Lines Changed",
+  "description": "Count lines changed in Python files and update docs",
+  "version": "1",
+  "when": {
+    "type": "postToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "python update_docs.py"
+  }
+}

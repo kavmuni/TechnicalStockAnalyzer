@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Update Docs on Python File Edit",
+  "description": "Update README and steering docs when Python files are edited",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "*.py"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "python update_docs.py"
+  }
+}
