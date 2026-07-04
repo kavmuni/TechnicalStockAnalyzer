@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "name": "Update Docs After Code Changes",
   "description": "Track code changes and update documentation after ~100 lines changed",
   "version": "1",

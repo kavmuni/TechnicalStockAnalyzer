@@ -1,0 +1,4 @@
+# file: D:\Important_personnel_docs\Inceptez_materials_Learning\GIT_folder\TechnicalStockAnalyzer\backend\models\__init__.py
+# hypothesis_version: 6.148.7
+
+['Bar', 'Candidate', 'ElderImpulse', 'ErrorResponse', 'ExtensionResult', 'FilterResult', 'IndicatorSet', 'NULL_PATTERN', 'PatternResult', 'RegimeResult', 'RiskResult', 'ScanRequest', 'ScanResult', 'Stage2Result', 'StrategyResult', 'SubScores', 'WeeklyBar']

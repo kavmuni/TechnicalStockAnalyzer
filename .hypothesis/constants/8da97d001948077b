@@ -1,0 +1,4 @@
+# file: D:\Important_personnel_docs\Inceptez_materials_Learning\GIT_folder\TechnicalStockAnalyzer\backend\config\settings.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.001, 0.003, 0.01, 0.02, 0.05, 0.07, 0.1, 0.12, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.5, 0.65, 0.75, 0.999, 1.0, 1.3, 2.0, 3.0, 4.0, 5.0, 7.0, 8.0, 10.0, 12.0, 15.0, 50.0, 60.0, 70.0, 80.0, 100.0, 20000000.0, 150, 365, 430, ',', '.env', ':', 'API_', 'INFO', 'POLYGON_TOKEN', 'SCORING_', 'api', 'bar_cache.db', 'ignore', 'max_concurrent', 'retry_backoff', 'scans.db', 'scoring', 'sha256:', 'timeout_s']

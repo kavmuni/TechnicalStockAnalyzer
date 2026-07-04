@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "name": "Update Docs on Python File Edit",
   "description": "Update README and steering docs when Python files are edited",
   "version": "1",

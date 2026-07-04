@@ -1,0 +1,4 @@
+# file: D:\Important_personnel_docs\Inceptez_materials_Learning\GIT_folder\TechnicalStockAnalyzer\backend\api\scan.py
+# hypothesis_version: 6.148.7
+
+[0.0, 404, '/scan', '/scan/{scan_id}', 'SCAN_NOT_FOUND', 'risk_on', 'scan']

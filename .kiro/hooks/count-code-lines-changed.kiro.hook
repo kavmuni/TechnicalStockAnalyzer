@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "name": "Count Code Lines Changed",
   "description": "Count lines changed in Python files and update docs",
   "version": "1",

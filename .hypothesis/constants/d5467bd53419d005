@@ -1,0 +1,4 @@
+# file: D:\Important_personnel_docs\Inceptez_materials_Learning\GIT_folder\TechnicalStockAnalyzer\backend\api\ticker.py
+# hypothesis_version: 6.148.7
+
+[404, '/ticker/{symbol}', '400', '404', 'SYMBOL_NOT_FOUND', 'as_of', 'chasing', 'entry_zone', 'extension_result', 'filter_result', 'final_score', 'market_regime', 'pattern', 'risk_off', 'risk_on', 'risk_pct', 'risk_rejection', 'score_penalty', 'severity', 'signal', 'signal_demotion', 'stage2_result', 'stop', 'strategy_results', 'subscores', 'symbol', 'target_1', 'target_2', 'ticker']

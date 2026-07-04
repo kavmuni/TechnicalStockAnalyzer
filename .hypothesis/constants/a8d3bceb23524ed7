@@ -1,0 +1,4 @@
+# file: D:\Important_personnel_docs\Inceptez_materials_Learning\GIT_folder\TechnicalStockAnalyzer\backend\pipeline\api_client.py
+# hypothesis_version: 6.148.7
+
+[0.0, 400, 429, 500, 1000, '/', '/v1/market/holidays', '10', '1000', '50000', 'APIClient', 'Authorization', 'CS', 'SPY', 'T', 'UPSTREAM_ERROR', 'UPSTREAM_RATE_LIMIT', 'UPSTREAM_TIMEOUT', 'active', 'adjusted', 'asc', 'c', 'filing_date', 'filing_date.gte', 'filing_date.lte', 'fiscal_period', 'h', 'l', 'limit', 'market', 'name', 'next_url', 'o', 'primary_exchange', 'results', 'sort', 'stocks', 't', 'ticker', 'true', 'type', 'v', 'vw']

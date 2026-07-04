@@ -1,0 +1,4 @@
+# file: D:\Important_personnel_docs\Inceptez_materials_Learning\GIT_folder\TechnicalStockAnalyzer\backend\pipeline\confluence_evaluator.py
+# hypothesis_version: 6.148.7
+
+[0.0, 70.0, 'c10_eps_growth', 'c1_close_gt_sma150', 'c2_close_gt_sma200', 'c3_sma150_gt_sma200', 'c4_sma200_rising', 'c6_close_gt_sma50', 'c7_above_52w_low', 'c8_near_52w_high', 'c9_rs_rank_ge_70', 'close_above_ema13', 'current_impulse', 'daily_not_red', 'elder_weekly', 'ema_rising', 'flipped_to_green', 'macd_rising', 'minervini', 'pass_count', 'prior_impulse', 's1_close_gt_sma150', 's2_sma150_rising', 's3_near_52w_high', 'stine']

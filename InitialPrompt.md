@@ -741,3 +741,38 @@ Keep the seam in v1 even though the default is no-op — wiring it later costs z
 *Build spec v2 · Noor Technical Agent · Massive REST · 30-day bullish selector*
 
  
+
+
+---
+
+## 25. User-Configurable Rules Screen & Market Cap Universe Selection
+
+Add a dedicated **Rules & Universe** screen accessible from the side navigation.
+
+### 25.1 Universe Selection
+- Toggle between **Predefined Watchlist** and **Custom Ticker List**
+- Predefined watchlists grouped by:
+  - **Region**: India (NSE) | United States (NYSE/Nasdaq)
+  - **Market Cap**: Large Cap | Mid Cap | Small Cap
+- Selecting a region + one or more cap segments automatically populates the ticker list
+- Ticker lists are served from `GET /watchlists` backend endpoint
+
+### 25.2 Rule Configuration
+- All `ScoringConfig` thresholds configurable per-scan via a form UI
+- Sections: Hard Filters, Stage 2, Composite Weights, Signal Thresholds, Minervini, Risk, Regime, Liquidity
+- Changed fields highlighted with `*` indicator
+- "Reset to Defaults" button restores server defaults (loaded from `GET /config/defaults`)
+- "Apply Rules & Go to Scanner" button saves overrides and navigates to Scanner tab
+
+### 25.3 Integration with Scanner
+- Active rule overrides shown as a badge on the Scanner form ("N overrides active")
+- Alert banner on Scanner when overrides are active, with link back to Rules screen
+- Rule overrides sent as `rule_overrides` field in `POST /scan` body
+- Backend applies overrides per-scan without modifying server-wide defaults
+- Overrides are recorded in `config_hash` for deterministic replay
+
+### 25.4 Backend Endpoints Added
+- `GET /watchlists` — returns predefined ticker lists by region and market cap
+- `GET /config/defaults` — returns current server-default `ScoringConfig` values
+
+*Build spec v3 · User-Configurable Rules · Market Cap Universe Selection*

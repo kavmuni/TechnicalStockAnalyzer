@@ -1,0 +1,4 @@
+# file: D:\Important_personnel_docs\Inceptez_materials_Learning\GIT_folder\TechnicalStockAnalyzer\backend\pipeline\risk_calculator.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.08, 0.95, 0.99, 1.0, 1.5, 2.0]
